@@ -1,0 +1,13 @@
+supplementary_figure,panel,design,wavelength_um,quantity,units,filename,status,source_pdf,source_pdf_sha256
+S11,a,BO06,4.3421,e2,V²/m²,BO06_E2_4p3421um.png,PNG rendered from supplied COMSOL PDF,BO06_E2_4p3421um.pdf,dbacb394b522a8577b6b86c99333136b13415a3b9e5f0fa4ef6645b4d78fbc4e
+S11,b,M201,4.3421,e2,V²/m²,M201_E2_4p3421um.png,PNG rendered from supplied COMSOL PDF,m201_e2_4p3421um.pdf,074b6e24087029e4c46b73b40c65baec6abbcf06348bb7e1cd2e7d3ef62bc696
+S11,c,RS03,4.3421,e2,V²/m²,RS03_E2_4p3421um.png,PNG rendered from supplied COMSOL PDF,Rs03_e2_4p3421um.pdf,9a1980a81b8e0b0aa7ed540c80e0f698bfb93e520d3c509bc36b08da8b6dbe60
+S11,d,BO06,4.7368,e2,V²/m²,BO06_E2_4p7368um.png,PNG rendered from supplied COMSOL PDF,Bo06_E2_4p7368um.pdf,5d2f58bbe57e3c2fa51b06b17a30feb41c95a2ef80a8588e48168a038118f5e5
+S11,e,M201,4.7368,e2,V²/m²,M201_E2_4p7368um.png,PNG rendered from supplied COMSOL PDF,m201_e2_4p7368um.pdf,627f5f58c9b7e619dbe44df9a09f05076f437eec903fc5f9a9cf2b651b08fcda
+S11,f,RS03,4.7368,e2,V²/m²,RS03_E2_4p7368um.png,PNG rendered from supplied COMSOL PDF,Rs03_e2_4p7368um.pdf,bd4468379846ad71c69b88bbb8c95e4f276dff178cd17663f75c241067e3931c
+S12,a,BO06,4.3421,qrh,W/m³,BO06_Qrh_4p3421um.png,PNG rendered from supplied COMSOL PDF,Bo06_Qrh_4p3421um.pdf,f99b08ccbd03a0e458ddb2ee34fac1711f8e32f4dcca377395019a9cd4894a6e
+S12,b,M201,4.3421,qrh,W/m³,M201_Qrh_4p3421um.png,PNG rendered from supplied COMSOL PDF,m201_qrh_4p3421um.pdf,9e7aef6fd0f11670a9d2be6ceac6577ef6f728f39a15781fbd6bda2e374bf3be
+S12,c,RS03,4.3421,qrh,W/m³,RS03_Qrh_4p3421um.png,PNG rendered from supplied COMSOL PDF,Rs03_qrh_4p3421um.pdf,384bd66bc7855ebf2279dbe44dce994b369c16f41ec67e1f534aba6591e6373f
+S12,d,BO06,4.7368,qrh,W/m³,BO06_Qrh_4p7368um.png,PNG rendered from supplied COMSOL PDF,Bo06_Qrh_4p7368um.pdf,d3c9189863694b30e6e92ab1bc703c4f56a876eb597d4b951c07fc91b99efe66
+S12,e,M201,4.7368,qrh,W/m³,M201_Qrh_4p7368um.png,PNG rendered from supplied COMSOL PDF,m201_qrh_4p7368um.pdf,db81abbee8e1587ee7fc342ec9bd543507d8854838b87f742ee444f4ab4015ba
+S12,f,RS03,4.7368,qrh,W/m³,RS03_Qrh_4p7368um.png,PNG rendered from supplied COMSOL PDF,Rs03_qrh_4p7368um.pdf,f1f6518208ef7d9bb362ab9981b1df0b9e26bae5449973914f13907a58013deb
