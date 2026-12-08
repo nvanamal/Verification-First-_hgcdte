@@ -1,6 +1,6 @@
 # Verification-First HgCdTe Screening — Paper 2
 
-Code and derived simulation data supporting **Verification-First Surrogate-Assisted Screening of Square-Footprint ITO Nanostructures for HgCdTe Infrared Photodetectors** (V7 computational record).
+Code and derived simulation data supporting **Verification-First Surrogate-Assisted Screening of Square-Footprint ITO Nanostructures for HgCdTe Infrared Photodetectors** (Photonics manuscript ID `photonics-4767301`).
 
 **Author:** Dr. Nagendrababu Vanamala · [ORCID](https://orcid.org/0000-0002-0909-0343)
 
@@ -45,13 +45,34 @@ For sensitivity checks without retraining, the supplied derived CSVs allow `pyth
 | `inputs/` | Three original corrected response/analysis workbooks; no optical-source tables |
 | `data/` | Derived responses, exact partitions, model metrics, learning subsets, candidate records, sensitivity and configuration tables |
 | `support/` | Documented reference partition recovery |
-| `refinement_exports/` | Nine BO06/M201 port and integrated-power CSV exports |
+| `refinement_exports/` | Nine archived BO06/M201 port and integrated-power CSVs, plus the 12 independent Tamanai benchmark CSVs |
 | `provenance/` | Author-provided production, BO06/M201 and material configuration transcriptions |
 | `Material_Provenance.json` | Unit handling, material domains, ITO hash/range and disclosure restrictions |
 | `environment.txt` | Recorded analysis environment |
 | `PUBLIC_FILE_SHA256SUMS.txt` | Checksums of the published files |
 
 Historical filenames containing “Blind” are retained for data compatibility; final publication terminology is retrospective held-out audit.
+
+## Revision verification datasets
+
+The full-wave computations used **COMSOL Multiphysics 5.3.1.201**. Geometry and wavelength are reported in µm, integrated absorbed power in W, electric-field intensity `|E|²` in V²/m², and resistive-loss density `ewfd.Qrh` in W/m³. The unweighted full-penalty objective is `J = mean(P_HgCdTe) − mean(P_ITO)`, with both means taken over the specified wavelength grid.
+
+| Dataset | Contents |
+|---|---|
+| [Numerical verification](numerical_verification_exports/) | BO06 and M201, three mesh levels, absorber and ITO power spectra, paired objectives and summaries. The M201 40-point HgCdTe spectrum is here. The [BO06 40-point spectrum](refinement_exports/BO06_40wl_hgcdte.csv) is already in the archive. |
+| [Solver tolerance](solver_tolerance/) | Both designs at relative tolerance 0.001, including raw material-power spectra and the paired and summary tables comparing 0.001 against 0.01. The archived 0.01 baselines are the L2 HgCdTe and ITO spectra in the numerical-verification folder. |
+| [M201 local search](m201_local_search/) | Frozen plan, executed geometries, raw material-power exports, wavelength-paired values, and 12-candidate objective summary. |
+| [Spatial maps](spatial_maps/) | Twelve centerline map PNGs from the supplied COMSOL PDFs for BO06, M201 and RS03 at 4.3421 and 4.7368 µm. The map inventory links figure panels to filenames and records source PDF hashes. |
+
+The numerical verification, solver-tolerance, local-search and spatial-map datasets use the archived ITO model. Its optical constants are interpolated linearly within the native table range and held constant at the nearest endpoint outside that range. The separate Tamanai benchmark uses the published SS-bulk Drude model, applied on the common 20-point wavelength grid to BO06, BO02, M201 and RS03. Its 12 existing CSVs in [refinement_exports](refinement_exports/) record HgCdTe power, ITO power and port balance.
+
+### M201 local-search protocol
+
+[M201_Frozen_Local_Search_Candidates.csv](m201_local_search/M201_Frozen_Local_Search_Candidates.csv) is the original planned set. [M201_local_search_12_candidate_design.csv](m201_local_search/M201_local_search_12_candidate_design.csv) is the executed set recovered from the COMSOL exports. Nine executed geometries differ from the frozen plan. The raw spectra and objective summary correspond to the executed geometries. M201-11 is the highest-scoring executed candidate in this local set, with independent mesh refinement still outstanding.
+
+### Spatial-map interpretation
+
+The PNGs preserve the plotted geometry, symbols, labels and color bars from the supplied COMSOL PDF map exports. Panels show interface close-ups and use independently scaled color bars. Read numerical values against each panel’s own scale. Different panels can use the same color for different magnitudes.
 
 ## Restricted materials and interpretation
 
